@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keyword" content="ranking, top 7, Geometry Dash, GeoDash">
+    <title>Top 7 Geometry Dash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h1>Top 7 Geometry Dash</h1>
+        <img src="./assets/ship_logo.png" alt="statek lecący">
+    </header>
+    
+    <main>
+        <nav>
+            <div class="navc" id="nav1"><a href="#level_ranking">Ranking poziomów</a></div>
+            <div class="navc" id="nav2"><a href="#galeria">Galeria poziomów</a></div>
+            <div class="navc" id="nav3"><a href="#formularz">Krótki formularz</a></div>
+        </nav>
+
+        
+        <div id="main">
+            <div id="main_left" class="mains">
+                <h2 id="level_ranking">Top 7 poziomów Geometry Dash:</h2>
+                <table>
+                    <tr><td class="table_index">1</td><td>Bloodbath</td></tr>
+                    <tr><td class="table_index">2</td><td>The Nightmare</td></tr>
+                    <tr><td class="table_index">3</td><td>Outerspace</td></tr>
+                    <tr><td class="table_index">4</td><td>Sonar</td></tr>
+                    <tr><td class="table_index">5</td><td>ReTraY</td></tr>
+                    <tr><td class="table_index">6</td><td>iSpyWithMyLittleEye</td></tr>
+                    <tr><td class="table_index">7</td><td>Is Normal</td></tr>
+                </table>
+
+                <h2>Top 7 graczy Geometry Dash:</h2>
+                <ul>
+                    <li><a href="https://gdbrowser.com/u/Zoink" target="_blank">Zoink</a></li>
+                    <li><a href="https://gdbrowser.com/u/wPopoff" target="_blank">wPopoff</a></li>
+                    <li><a href="https://gdbrowser.com/u/zLevii" target="_blank">zLevii</a></li>
+                    <li><a href="https://gdbrowser.com/u/Trick" target="_blank">Trick</a></li>
+                    <li><a href="https://gdbrowser.com/u/Netermindsss" target="_blank">Netermind</a></li>
+                    <li><a href="https://gdbrowser.com/u/bertii9" target="_blank">bertii9</a></li>
+                    <li><a href="https://gdbrowser.com/u/o55" target="_blank">o55</a></li>
+                </ul>
+            </div>
+
+            <div id="main_right" class="mains">
+                <h2>Poziom Geometry Dash na mapach Google:</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51234214.65943496!2d-171.1726667812619!3d38.39320742446374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xac3e38ead9f78629%3A0x50d14412d4052239!2sSonic%20Wave%20Marketing!5e0!3m2!1spl!2spl!4v1796370814408!5m2!1spl!2spl" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            
+                <h2>Przykładowy film muzyki z gry:</h2>
+                <iframe src="https://youtube.com/embed/aYKN5_b7yVo" frameborder="0"></iframe>
+            </div>
+        </div>
+            
+        <div id="not_main_bottom">
+
+            <div id="galeria">
+                <h3>Przykładowe popularne poziomy w grze:</h3>    
+            
+                <iframe name="levels" frameborder="0"></iframe>
+
+                <div class="galeria_kontener">
+                    <a href="./assets/acheron.webp" target="levels"><img src="./assets/acheron.webp" alt="poziom"></a>
+                    <a href="./assets/eod.webp" target="levels"><img src="./assets/eod.webp" alt="poziom"></a>
+                    <a href="./assets/flamewall.webp" target="levels"><img src="./assets/flamewall.webp" alt="poziom"></a>
+                    <a href="./assets/grief.webp" target="levels"><img src="./assets/grief.webp" alt="poziom"></a>
+                    <a href="./assets/sclubstep.webp" target="levels"><img src="./assets/sclubstep.webp" alt="poziom"></a>
+                </div>
+            </div>
+        
+            <h3 id="formularz">Krótki formularz</h3>
+                <form method="post">
+
+                    <p>Czy grasz w grę Geometry Dash?</p>
+
+                    <label for="rad_1">Tak</label>
+                    <input type="radio" name="opcja" value="1" id="rad_1"><br>
+
+                    <label for="rad_2">Nie</label>
+                    <input type="radio" name="opcja" value="1" id="rad_2"><br>
+
+                    <label for="rad_3">Czasami / rzadko</label>
+                    <input type="radio" name="opcja" value="1" id="rad_3"><br>
+                    <br>
+                    
+                    <input type="checkbox" checked name="zgoda" value="tak" id="chbox">
+                    <label for="chbox">Zapisz się do naszego newslettera</label><br>
+
+                    <br><br>
+                    <label for="wiadomosc">Opisz swoje doświadczenie z grą:</label><br>
+                    <textarea id="wiadomosc" name="wiadomosc" rows="4"></textarea><br>
+
+                    <button type="submit">Wyślij</button>
+                    <button type="reset">Wyczyść</button>
+
+                </form>
+        </div>
+    </main>
+    
+    <footer><p>Autor: Maks Ciarciński, klasa 2ta gr1</p></footer>
+    
+</body>
+</html>
